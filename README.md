@@ -80,8 +80,11 @@ print(summary)
 <H3>Output</H3>
 
 <img width="954" height="22" alt="image" src="https://github.com/user-attachments/assets/6603a291-295b-4b47-9655-daad534fced0" />
+<img width="836" height="86" alt="image" src="https://github.com/user-attachments/assets/c2736e6a-2e85-442f-a941-2ebddd14f01b" />
 
 
+
+#Since full output is not visible due to broad width 
 Original Text: 
 Natural language processing (NLP) is a subfield of artificial intelligence that enables computers to understand, interpret, and generate human language. It combines computational linguistics with statistical, machine learning, and deep learning models. NLP is widely used in everyday applications such as voice assistants, spam detection, machine translation, sentiment analysis, and chatbots. Text summarization is an important NLP task that automatically condenses long documents into shorter versions while preserving key information. By analyzing word frequencies and sentence structures, algorithms can extract the most relevant sentences from a text.
 
