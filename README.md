@@ -84,7 +84,7 @@ print(summary)
 
 
 
-#Since full output is not visible due to broad width 
+#Since full output is not visible due to broad width <br>
 Original Text: 
 Natural language processing (NLP) is a subfield of artificial intelligence that enables computers to understand, interpret, and generate human language. It combines computational linguistics with statistical, machine learning, and deep learning models. NLP is widely used in everyday applications such as voice assistants, spam detection, machine translation, sentiment analysis, and chatbots. Text summarization is an important NLP task that automatically condenses long documents into shorter versions while preserving key information. By analyzing word frequencies and sentence structures, algorithms can extract the most relevant sentences from a text.
 
