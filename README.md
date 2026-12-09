@@ -61,7 +61,8 @@ def generate_summary(text,num_sentences=3):
 	# Select top N sentences with highest scores
 	summary_sentences= sorted(sentence_scores, key=sentence_scores.get,reverse=True) [ : num_sentences]
 
-	return '\n'.join(summary_sentences)
+	return ' '. join(summary_sentences)
+
 
 
 
