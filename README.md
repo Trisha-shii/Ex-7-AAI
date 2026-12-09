@@ -61,22 +61,24 @@ def generate_summary(text,num_sentences=3):
 	# Select top N sentences with highest scores
 	summary_sentences= sorted(sentence_scores, key=sentence_scores.get,reverse=True) [ : num_sentences]
 
-	return ' '. join(summary_sentences)
+	return '\n'.join(summary_sentences)
+
+
 
 
 input_file="/content/NLPINTRO.txt"
 with open(input_file, 'r') as file:
 	input_text = file.read()
 summary = generate_summary(input_text)
-#print("Origina1 Text: ")
-#print (input_text )
+print("Origina1 Text: ")
+print (input_text )
 print( " \nSummary : " )
 print(summary)
 ```
 
 <H3>Output</H3>
 
-<img width="844" height="24" alt="image" src="https://github.com/user-attachments/assets/da25f74b-33bc-4251-bffc-f8c527ebf13a" />
+
 
 
 <H3>Result:</H3>
